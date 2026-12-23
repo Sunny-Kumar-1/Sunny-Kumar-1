@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Sunny Kumar — AI/ML Engineer | Python, Java, SQL">
+  <defs>
+    <linearGradient id="bgL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAFBFB"/>
+      <stop offset="48%" stop-color="#EEF3F5"/>
+      <stop offset="100%" stop-color="#E1EBEE"/>
+    </linearGradient>
+    <radialGradient id="haloL" cx="76%" cy="44%" r="34%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#EAF2F4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#EAF2F4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ridgeFarL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8FAEB4" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#FAFBFB" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ridgeNearL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5E8990" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#EEF3F5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scrimL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAFBFB" stop-opacity="0.94"/>
+      <stop offset="45%" stop-color="#FAFBFB" stop-opacity="0.72"/>
+      <stop offset="72%" stop-color="#FAFBFB" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FAFBFB" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clipL">
+      <rect width="1200" height="300" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipL)">
+    <rect width="1200" height="300" fill="url(#bgL)"/>
+    <rect width="1200" height="300" fill="url(#haloL)"/>
+
+    <!-- Antique champagne geometric sigil (right focal anchor) -->
+    <g transform="translate(916,138)" fill="none" stroke="#BFA97E">
+      <circle r="112" stroke-width="1" opacity="0.52"/>
+      <circle r="94" stroke-width="0.8" stroke-dasharray="3 6" opacity="0.54"/>
+      <circle r="62" stroke-width="1" opacity="0.42"/>
+      <polygon points="0,-94 81,47 -81,47" stroke-width="0.8" opacity="0.32"/>
+      <polygon points="0,94 81,-47 -81,-47" stroke-width="0.8" opacity="0.32"/>
+      <line x1="-136" y1="0" x2="136" y2="0" stroke-width="0.6" opacity="0.26"/>
+      <line x1="0" y1="-130" x2="0" y2="130" stroke-width="0.6" opacity="0.26"/>
+      <path d="M0 -18 Q2.5 -2.5 18 0 Q2.5 2.5 0 18 Q-2.5 2.5 -18 0 Q-2.5 -2.5 0 -18 Z" fill="#C7B084" stroke="none" opacity="0.9"/>
+    </g>
+
+    <!-- Distant 4-point celestial glints -->
+    <path d="M718 68 Q720 79 731 81 Q720 83 718 94 Q716 83 705 81 Q716 79 718 68 Z" fill="#85A9AF" opacity="0.62"/>
+    <path d="M1112 58 Q1113.5 66 1121 67.5 Q1113.5 69 1112 77 Q1110.5 69 1103 67.5 Q1110.5 66 1112 58 Z" fill="#BFA97E" opacity="0.72"/>
+
+    <!-- Misty northern horizon ridges -->
+    <path d="M0 242 L130 186 L280 226 L450 176 L620 218 L770 156 L928 212 L1068 148 L1200 202 L1200 300 L0 300 Z" fill="url(#ridgeFarL)"/>
+    <path d="M0 264 L185 218 L390 256 L595 204 L812 252 L988 194 L1200 244 L1200 300 L0 300 Z" fill="url(#ridgeNearL)"/>
+
+    <!-- Subtle drifting moon-flower petals -->
+    <g fill="#7FA4AA" opacity="0.46">
+      <ellipse cx="640" cy="128" rx="6" ry="2.6" transform="rotate(-26 640 128)"/>
+      <ellipse cx="764" cy="186" rx="5" ry="2.2" transform="rotate(30 764 186)"/>
+      <ellipse cx="1054" cy="196" rx="5.6" ry="2.4" transform="rotate(-20 1054 196)"/>
+      <ellipse cx="838" cy="72" rx="4.2" ry="1.9" transform="rotate(40 838 72)"/>
+    </g>
+
+    <!-- Soft left scrim for razor-sharp typography -->
+    <rect width="1200" height="300" fill="url(#scrimL)"/>
+
+    <!-- Typography -->
+    <line x1="68" y1="86" x2="96" y2="86" stroke="#BFA97E" stroke-width="1.5"/>
+    <text x="108" y="90" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.4" fill="#BFA97E">B.TECH CS · RCET BHILAI · 2022–2026</text>
+
+    <text x="68" y="158" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', serif" font-size="56" font-weight="400" fill="#1C272D" letter-spacing="-0.6">Sunny Kumar</text>
+    <text x="68" y="196" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#4E787F">AI/ML Engineer  ·  Python • Java • SQL</text>
+    <text x="68" y="232" font-family="Georgia, 'Palatino Linotype', serif" font-style="italic" font-size="14" fill="#63747C">Quietly working away — building reproducible ML systems &amp; calm software.</text>
+
+    <!-- Fine outer frame -->
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.5" fill="none" stroke="#BFA97E" stroke-opacity="0.42" stroke-width="1.5"/>
+  </g>
+</svg>
