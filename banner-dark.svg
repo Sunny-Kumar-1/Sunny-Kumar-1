@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Sunny Kumar — AI/ML Engineer | Python, Java, SQL">
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#081332"/>
+      <stop offset="52%" stop-color="#142C6A"/>
+      <stop offset="100%" stop-color="#224489"/>
+    </linearGradient>
+    <radialGradient id="moonHaloD" cx="89%" cy="28%" r="28%">
+      <stop offset="0%" stop-color="#FFFCE8" stop-opacity="0.98"/>
+      <stop offset="22%" stop-color="#D4E8FF" stop-opacity="0.52"/>
+      <stop offset="58%" stop-color="#6EA0E8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#6EA0E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cloudD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D6E7FA" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#3F67AE" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="waterD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8F6FF" stop-opacity="0.92"/>
+      <stop offset="66%" stop-color="#7CBCEB" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#4F89C8" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="blossomD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2CCFA"/>
+      <stop offset="58%" stop-color="#C98EDF"/>
+      <stop offset="100%" stop-color="#7F57A6"/>
+    </linearGradient>
+    <linearGradient id="scrimD" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#081332" stop-opacity="0.94"/>
+      <stop offset="46%" stop-color="#0B1636" stop-opacity="0.76"/>
+      <stop offset="68%" stop-color="#0B1636" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B1636" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clipD">
+      <rect width="1200" height="300" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipD)">
+    <rect width="1200" height="300" fill="url(#bgD)"/>
+    <rect width="1200" height="300" fill="url(#moonHaloD)"/>
+
+    <!-- Full moon -->
+    <circle cx="1072" cy="80" r="34" fill="#FFFDF0"/>
+
+    <!-- Subtle stars -->
+    <g fill="#EAF3FF" opacity="0.72">
+      <circle cx="642" cy="48" r="1.2"/><circle cx="724" cy="76" r="1.0"/><circle cx="810" cy="36" r="1.3"/>
+      <circle cx="964" cy="46" r="1.1"/><circle cx="1148" cy="54" r="1.2"/><circle cx="1152" cy="142" r="1.0"/>
+    </g>
+
+    <!-- Drifting luminous clouds -->
+    <path d="M580 186 Q632 142 696 154 Q734 118 796 142 Q842 152 860 190 L580 190 Z" fill="url(#cloudD)" opacity="0.58"/>
+    <path d="M980 176 Q1034 134 1094 148 Q1132 114 1210 144 L1210 188 L980 188 Z" fill="url(#cloudD)" opacity="0.68"/>
+
+    <!-- Distant spire peak & pagoda -->
+    <path d="M726 286 Q762 184 776 80 L784 36 Q786 20 790 20 Q794 20 796 36 L804 80 Q818 184 854 286 Z" fill="#1C3774" opacity="0.64"/>
+    <g transform="translate(696,178) scale(0.84)" fill="#13203B">
+      <rect x="21" y="0" width="2" height="22"/>
+      <path d="M8 26 Q22 22 36 26 L32 30 L12 30 Z"/><rect x="14" y="30" width="16" height="10"/>
+      <path d="M5 40 Q22 35 39 40 L35 44 L9 44 Z"/><rect x="12" y="44" width="20" height="11"/>
+      <path d="M2 55 Q22 49 42 55 L38 59 L6 59 Z"/><rect x="10" y="59" width="24" height="12"/>
+      <path d="M-2 71 Q22 65 46 71 L41 75 L3 75 Z"/><rect x="8" y="75" width="28" height="36"/>
+      <rect x="19" y="63" width="6" height="4" fill="#E2BE74" opacity="0.58"/>
+    </g>
+
+    <!-- Right craggy waterfall cliff -->
+    <path d="M1044 300 L1058 192 Q1098 164 1152 174 L1208 202 L1208 300 Z" fill="#15223D"/>
+    <ellipse cx="1096" cy="166" rx="26" ry="11" fill="url(#blossomD)" opacity="0.82"/>
+    <rect x="1090" y="196" width="5" height="90" rx="2.5" fill="url(#waterD)" opacity="0.55"/>
+
+    <!-- Arching blossom trunk -->
+    <path d="M976 206 Q1036 144 1026 88 Q1016 38 942 38 Q888 38 874 82" fill="none" stroke="#221E2D" stroke-width="24" stroke-linecap="round"/>
+    <path d="M976 206 Q1036 144 1026 88 Q1016 38 942 38 Q888 38 874 82" fill="none" stroke="#4D4A6B" stroke-width="9" stroke-linecap="round" opacity="0.40"/>
+
+    <!-- Orchid-sakura cloud canopies -->
+    <path d="M846 68 Q842 40 882 40 Q904 12 948 20 Q986 10 1014 40 Q1044 42 1042 68 Z" fill="url(#blossomD)"/>
+    <path d="M792 132 Q786 112 818 112 Q834 94 866 108 Q884 114 876 132 Z" fill="url(#blossomD)" opacity="0.94"/>
+    <path d="M982 128 Q978 106 1016 104 Q1046 84 1078 110 Q1098 116 1088 134 Z" fill="url(#blossomD)" opacity="0.94"/>
+
+    <!-- Central rock cliff & twin waterfalls -->
+    <path d="M836 300 L856 196 Q890 180 930 184 Q968 180 994 198 L1012 300 Z" fill="#16223D"/>
+    <rect x="888" y="196" width="11" height="104" rx="5.5" fill="url(#waterD)"/>
+    <rect x="946" y="196" width="13" height="104" rx="6.5" fill="url(#waterD)"/>
+    <rect x="866" y="208" width="6" height="92" rx="3" fill="url(#waterD)" opacity="0.66"/>
+
+    <!-- Tiered moonlit indigo citadel keep -->
+    <g transform="translate(866,86) scale(0.92)">
+      <rect x="14" y="108" width="102" height="12" fill="#8E323B"/>
+      <rect x="12" y="104" width="106" height="4" fill="#B6464F"/>
+      <rect x="24" y="82" width="82" height="24" fill="#DCE5F2"/>
+      <g fill="#F0C872">
+        <rect x="32" y="88" width="8" height="10" rx="1"/><rect x="46" y="88" width="8" height="10" rx="1"/>
+        <rect x="61" y="88" width="8" height="10" rx="1"/><rect x="76" y="88" width="8" height="10" rx="1"/>
+        <rect x="90" y="88" width="8" height="10" rx="1"/>
+      </g>
+      <path d="M4 86 Q65 68 126 86 L116 74 Q65 60 14 74 Z" fill="#1F3468"/>
+      <rect x="32" y="54" width="66" height="22" fill="#D2DDEF"/>
+      <g fill="#F0CF86">
+        <rect x="42" y="59" width="7" height="9" rx="1"/><rect x="54" y="59" width="7" height="9" rx="1"/>
+        <rect x="69" y="59" width="7" height="9" rx="1"/><rect x="81" y="59" width="7" height="9" rx="1"/>
+      </g>
+      <path d="M18 58 Q65 40 112 58 L102 46 Q65 32 28 46 Z" fill="#1D3163"/>
+      <rect x="42" y="30" width="46" height="18" fill="#E3ECF7"/>
+      <rect x="58" y="34" width="14" height="8" rx="1" fill="#F4D795"/>
+      <path d="M30 34 Q65 18 100 34 L88 22 Q65 12 42 22 Z" fill="#1A2B5A"/>
+      <path d="M44 20 L41 10 L48 16 Z" fill="#E2BE74"/>
+      <path d="M86 20 L89 10 L82 16 Z" fill="#E2BE74"/>
+      <rect x="44" y="18" width="42" height="2.4" fill="#E2BE74"/>
+    </g>
+
+    <!-- Curved crimson bridge -->
+    <path d="M778 298 Q924 222 1072 298" fill="none" stroke="#8C3039" stroke-width="9" stroke-linecap="round"/>
+    <path d="M778 286 Q924 210 1072 286" fill="none" stroke="#B64B56" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Drifting orchid petals -->
+    <g fill="#F0C7F7" opacity="0.82">
+      <ellipse cx="662" cy="112" rx="5.2" ry="2.2" transform="rotate(-24 662 112)"/>
+      <ellipse cx="748" cy="144" rx="4.2" ry="1.9" transform="rotate(34 748 144)"/>
+      <ellipse cx="1016" cy="186" rx="4.8" ry="2.1" transform="rotate(-18 1016 186)"/>
+      <ellipse cx="834" cy="222" rx="4.5" ry="2.0" transform="rotate(24 834 222)"/>
+    </g>
+
+    <!-- Soft left scrim for razor-sharp typography -->
+    <rect width="1200" height="300" fill="url(#scrimD)"/>
+
+    <!-- Typography -->
+    <line x1="68" y1="86" x2="96" y2="86" stroke="#E2BE74" stroke-width="1.5"/>
+    <text x="108" y="90" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.4" fill="#E2BE74">B.TECH CS · RCET BHILAI · 2022–2026</text>
+
+    <text x="68" y="158" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', serif" font-size="56" font-weight="400" fill="#EEF3FB" letter-spacing="-0.6">Sunny Kumar</text>
+    <text x="68" y="196" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#7FBCE6">AI/ML Engineer  ·  Python • Java • SQL</text>
+    <text x="68" y="232" font-family="Georgia, 'Palatino Linotype', serif" font-style="italic" font-size="14" fill="#BFD0EA">Quietly working away — building reproducible ML systems &amp; calm software.</text>
+
+    <!-- Fine outer frame -->
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.5" fill="none" stroke="#CFA0E8" stroke-opacity="0.36" stroke-width="1.5"/>
+  </g>
+</svg>
